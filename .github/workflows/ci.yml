@@ -18,7 +18,7 @@ jobs:
           cache: true
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.15.0
 
@@ -95,7 +95,7 @@ jobs:
       # The repo-wide Lint job runs without build tags and therefore never sees
       # these files; lint them here with the tag set.
       - name: golangci-lint (localstack-tagged package)
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.15.0
           args: --build-tags=localstack ./test/localstack/...
